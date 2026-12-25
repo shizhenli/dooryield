@@ -1,0 +1,16 @@
+{
+  "name": "dooryield",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DoorYield — modern calculators and offline spreadsheets for independent landlords managing 1 to 5 rental properties.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}

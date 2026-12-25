@@ -1,0 +1,2091 @@
+{
+  "slug": "dooryield",
+  "siteId": "G03-dooryield",
+  "brandName": "DoorYield",
+  "designVariant": "swiss-clean",
+  "tagline": "Small-Portfolio Rental Cash Flow & Expense Ledger",
+  "siteUrl": "https://dooryield.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1V5xKcCmlLEXzwrhcf7CKg",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Rental Income & Expense Spreadsheet Kit",
+  "productShortName": "Rental Ledger Kit",
+  "serviceOnly": false,
+  "niche": "independent landlords managing 1 to 5 rental properties",
+  "hero": {
+    "eyebrow": "Rental numbers for 1–5 unit landlords",
+    "titleHtml": "Rent, reserves and real cash flow — <em>without the spreadsheet guesswork.</em>",
+    "lead": "DoorYield turns rent rolls, operating costs, vacancy and debt service into clear monthly cash flow and return numbers — so small landlords know which property actually pays.",
+    "primaryCta": "Try the free cash-flow calculator",
+    "secondaryCta": "Get the $19 ledger kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for 1–5 unit portfolios",
+      "Spreadsheet kit works offline"
+    ],
+    "chip": "Made for independent landlords",
+    "badgeLabel": "Sample property",
+    "badgeValue": "$74/mo",
+    "badgeNote": "cash flow after reserves · 1.18 DSCR",
+    "heroAlt": "Rental property ledger, keys and a monthly cash flow summary on a clean desk"
+  },
+  "seo": {
+    "homeTitle": "Rental Cash Flow, Cap Rate & Vacancy Calculators | DoorYield",
+    "homeDescription": "Free rental property calculators for small landlords: net cash flow, NOI, cap rate, cash-on-cash return, vacancy cost and maintenance reserves — plus a $19 offline ledger kit.",
+    "proKitTitle": "DoorYield Rental Income & Expense Spreadsheet Kit — $19 Offline Landlord Ledger",
+    "proKitDescription": "Track rent, expenses, vacancy, reserves and loan payments for up to five rental units. Four linked worksheets plus an annual summary and CSV starter. One-time $19.",
+    "guidesTitle": "Rental Property Cash Flow & Return Guides | DoorYield",
+    "guidesDescription": "Practical guides for small landlords: rental cash flow and NOI, cap rate, cash-on-cash return, vacancy costs and maintenance reserves with worked examples."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to run a small portfolio",
+    "title": "From “the rent covers the mortgage” to cash flow you can trust.",
+    "lead": "Most small landlords stop at rent minus mortgage. DoorYield makes room for taxes, insurance, management, vacancy, maintenance and capital reserves before you decide a property is working.",
+    "beforeTag": "Before DoorYield",
+    "beforeTitle": "Rent in, bills out, hope left over.",
+    "beforeLead": "You check the bank account and assume the difference is profit. A vacancy, a water heater or a tax bill then wipes out the year.",
+    "beforeItems": [
+      "Cash flow measured as rent minus mortgage, with no reserves or vacancy.",
+      "Expenses scattered across bank statements, receipts and memory.",
+      "No idea whether a property returns 4% or 9% on the cash invested.",
+      "Surprise repairs funded from personal savings instead of a plan."
+    ],
+    "afterTag": "With DoorYield",
+    "afterTitle": "Every unit measured the same way.",
+    "afterLead": "You open one ledger, enter rent, expenses and debt service for each unit, and see cash flow, NOI, DSCR and reserves update together.",
+    "afterItems": [
+      "Monthly cash flow after taxes, insurance, management, maintenance and reserves.",
+      "Vacancy and turnover costs priced before they hit the bank account.",
+      "Cap rate and cash-on-cash return for comparing deals.",
+      "A maintenance reserve schedule that turns surprise repairs into monthly numbers."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Rental Income & Expense Ledger",
+        "description": "Four linked worksheets: Rent Roll, Expense Ledger, Cash Flow & NOI and Maintenance Reserve Planner.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Chart of Accounts Starter",
+        "description": "Common rental income and expense categories with sample entries and tax-ready grouping.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Annual Property Summary",
+        "description": "A one-page per-property statement covering income, operating expenses, NOI, debt service and cash flow.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Landlord Quick-Start Card",
+        "description": "A one-page setup and formula reference for cash flow, cap rate, DSCR and reserves.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Ledger preview",
+    "title": "See the ledger before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Rental Income & Expense Spreadsheet Kit — built to be opened, understood and used for your next month close.",
+    "sideEyebrow": "Ledger preview",
+    "sideTitle": "One calm ledger for every unit.",
+    "sideLead": "No more guessing from the bank balance. Enter the rent roll, log expenses, and see cash flow, NOI, DSCR and reserves update in one place.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a CSV chart of accounts, a print-ready annual property summary and a one-page formula card.",
+    "imageAlt": "Illustrated preview of the DoorYield Rental Income and Expense Spreadsheet Kit with four worksheet tabs",
+    "tabs": [
+      {
+        "key": "rent",
+        "label": "Rent Roll",
+        "sheetTitle": "Rent_Roll.xlsx · March 2027 · 3 units",
+        "columns": [
+          "Unit",
+          "Status",
+          "Rent",
+          "Other income",
+          "Vacancy loss"
+        ],
+        "numericCols": [
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "1428 Oak St · Upper",
+            "Paid",
+            "$1,450",
+            "$35",
+            "$0"
+          ],
+          [
+            "1428 Oak St · Lower",
+            "Paid",
+            "$1,250",
+            "$0",
+            "$0"
+          ],
+          [
+            "77 Pine Ave",
+            "Renewal pending",
+            "$1,395",
+            "$25",
+            "$0"
+          ],
+          [
+            "Garage + laundry",
+            "Shared",
+            "$0",
+            "$70",
+            "$0"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "3 units",
+          "$4,095",
+          "$130",
+          "$0"
+        ],
+        "footer": "Vacancy loss updates automatically when a unit is marked vacant.",
+        "pill": "3 units · $4,095 rent"
+      },
+      {
+        "key": "expenses",
+        "label": "Expense Ledger",
+        "sheetTitle": "Expense_Ledger.xlsx · March 2027",
+        "columns": [
+          "Category",
+          "Budget",
+          "Actual",
+          "Variance",
+          "Annual"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Property tax",
+            "$300",
+            "$300",
+            "$0",
+            "$3,600"
+          ],
+          [
+            "Insurance",
+            "$110",
+            "$110",
+            "$0",
+            "$1,320"
+          ],
+          [
+            "Management",
+            "$320",
+            "$316",
+            "+$4",
+            "$3,792"
+          ],
+          [
+            "Repairs & turnover",
+            "$180",
+            "$245",
+            "-$65",
+            "$2,940"
+          ],
+          [
+            "Utilities (common)",
+            "$85",
+            "$79",
+            "+$6",
+            "$948"
+          ]
+        ],
+        "highlight": [
+          "Total operating",
+          "$995",
+          "$1,050",
+          "-$55",
+          "$12,600"
+        ],
+        "footer": "Variance compares actual spend with the monthly budget; positive means under budget.",
+        "pill": "Operating expenses $1,050"
+      },
+      {
+        "key": "cashflow",
+        "label": "Cash Flow & NOI",
+        "sheetTitle": "Cash_Flow_NOI.xlsx · Q1 2027",
+        "columns": [
+          "Month",
+          "Gross rent",
+          "Operating exp.",
+          "NOI",
+          "Cash flow"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "January",
+            "$4,095",
+            "$1,050",
+            "$3,045",
+            "$1,595"
+          ],
+          [
+            "February",
+            "$4,095",
+            "$1,010",
+            "$3,085",
+            "$1,635"
+          ],
+          [
+            "March",
+            "$4,095",
+            "$1,050",
+            "$3,045",
+            "$1,595"
+          ]
+        ],
+        "highlight": [
+          "Q1 total",
+          "$12,285",
+          "$3,110",
+          "$9,175",
+          "$4,825"
+        ],
+        "footer": "Debt service of $1,450 per month is deducted after NOI.",
+        "pill": "$4,825 Q1 cash flow"
+      },
+      {
+        "key": "reserve",
+        "label": "Maintenance Reserve",
+        "sheetTitle": "Maintenance_Reserve.xlsx · 2027 funding plan",
+        "columns": [
+          "Component",
+          "Replacement cost",
+          "Life (yrs)",
+          "Annual reserve",
+          "Balance"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Roof",
+            "$12,000",
+            "25",
+            "$480",
+            "$2,400"
+          ],
+          [
+            "HVAC",
+            "$9,500",
+            "18",
+            "$528",
+            "$1,584"
+          ],
+          [
+            "Water heater",
+            "$1,800",
+            "12",
+            "$150",
+            "$450"
+          ],
+          [
+            "Interior refresh",
+            "$6,500",
+            "8",
+            "$813",
+            "$1,626"
+          ]
+        ],
+        "highlight": [
+          "Total reserve",
+          "$29,800",
+          "—",
+          "$1,971",
+          "$6,060"
+        ],
+        "footer": "Balances show the current reserve account allocated by component.",
+        "pill": "$1,971 / year"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The ledger is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The chart of accounts is a plain .csv and the annual summary and quick-start card are PDFs. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-unit charges or hidden renewals. The free web calculators stay free, and your ledger files are yours to keep and use offline."
+    },
+    {
+      "q": "Can I use it for one to five units, including a duplex or house hack?",
+      "a": "Yes. The kit is built for small portfolios of one to five units. Add a row for each unit or income stream, enter shared expenses once, and roll the results up to a property and portfolio view. Duplexes, ADUs, small multifamily buildings and house hacks all fit the same structure."
+    },
+    {
+      "q": "Which expenses should I track separately?",
+      "a": "Keep operating expenses separate from debt service and capital reserves. Operating expenses include property tax, insurance, management, maintenance, utilities, HOA dues and leasing costs. Debt service is the loan payment, and capital reserves fund future roof, HVAC, water heater and interior refresh work. That separation keeps NOI comparable between properties."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set up your units or opening balances, email support and we will help you get the ledger running. A one-page quick-start card is included with the formulas."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A clearer view of every unit.",
+    "lead": "Start with the free calculators. When you want a repeatable monthly ledger for your portfolio, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "DoorYield Rental Income & Expense Spreadsheet Kit",
+    "cardTitle": "Rent roll, expenses, cash flow and reserves in one place.",
+    "cardLead": "A complete offline ledger for small landlords: track income and operating costs by unit, calculate NOI and cash flow, and fund maintenance before it becomes a surprise.",
+    "note": "No subscription. No per-unit fees. Works offline.",
+    "features": [
+      "4-tab Rental Income & Expense Workbook (.xlsx)",
+      "Chart of accounts starter (.csv) with tax-ready categories",
+      "Per-unit rent roll with vacancy and other income tracking",
+      "Monthly and annual cash flow, NOI and DSCR view",
+      "Maintenance reserve planner plus print-ready annual summary (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Ledger Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the ledger does not fit your portfolio, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Rental Ledger Kit",
+    "heroEyebrow": "DoorYield Rental Income & Expense Spreadsheet Kit",
+    "heroTitle": "Know what each rental actually earns.",
+    "heroLead": "Stop judging a property by the bank balance. Get one offline workbook that keeps rent, expenses, vacancy, reserves and debt service in sync — built for independent landlords managing one to five units.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-unit charges. 14-day money-back guarantee.",
+    "cta": "Get the Ledger Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a unit-level rent roll, an expense ledger, a cash flow and NOI view, and a maintenance reserve plan.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from rent day to a clean annual view.",
+    "stepsLead": "Set up your units and opening balances once. After that, monthly bookkeeping is a short update instead of a shoebox of receipts.",
+    "steps": [
+      {
+        "title": "Add your units and opening balances",
+        "description": "List each unit, rent, other income and the opening balance for taxes, insurance, reserves and loans. The rent roll becomes the single source for monthly income."
+      },
+      {
+        "title": "Log the month in the expense ledger",
+        "description": "Categorize operating costs such as management, repairs, utilities and HOA dues. Keep debt service separate so NOI stays comparable between properties."
+      },
+      {
+        "title": "Review cash flow, returns and reserves",
+        "description": "Read monthly cash flow, NOI, DSCR and annual return figures, then update the maintenance reserve plan so the next roof or HVAC replacement is already funded."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them for every unit.",
+    "compareEyebrow": "Free tools vs Ledger Kit",
+    "compareTitle": "Free tools answer one question. The ledger runs the portfolio.",
+    "compareLead": "The free web calculators stay free. The kit is for landlords who want a repeatable monthly system that keeps every unit, expense and reserve in one file.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Ledger Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Rent roll",
+        "No unit-level tracker",
+        "Unit rows with rent, other income, vacancy status and totals"
+      ],
+      [
+        "Expense tracking",
+        "One property estimate at a time",
+        "Categorized monthly expense ledger with budget vs actual"
+      ],
+      [
+        "Cash flow & NOI",
+        "Net cash flow calculator",
+        "Monthly and annual cash flow, NOI and DSCR calculations"
+      ],
+      [
+        "Returns",
+        "Cap rate and cash-on-cash calculator",
+        "Return comparison once purchase price, loan and income are entered"
+      ],
+      [
+        "Maintenance reserves",
+        "Reserve planner for one property",
+        "Component reserve schedule with current balances and annual funding"
+      ],
+      [
+        "Annual summary",
+        "Not included",
+        "Per-property annual statement ready for your records and tax prep"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Ledger questions",
+    "faqTitle": "A few things buyers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the kit?",
+        "a": "The main ledger is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The chart of accounts is a plain .csv, and the annual summary and quick-start card are PDFs. No macros, add-ins or paid software are required."
+      },
+      {
+        "q": "Can I track one to five units or more?",
+        "a": "Yes. The kit is designed around one to five units, with one row per unit or income stream and a rolled-up property view. If your portfolio grows, you can copy the unit rows or duplicate the workbook for the next property without changing the formulas."
+      },
+      {
+        "q": "Does it calculate NOI and cash flow correctly?",
+        "a": "NOI is calculated after operating expenses and before debt service and capital reserves. Cash flow then subtracts the loan payment and monthly reserve funding. That separation matches how lenders and buyers look at a rental and keeps the numbers comparable between properties."
+      },
+      {
+        "q": "Can I use the ledger for tax preparation?",
+        "a": "The expense categories are grouped so your records are organized and easier to hand to a tax preparer. The kit is a bookkeeping and planning tool, not tax advice, so confirm treatment of depreciation, repairs and capital improvements with a qualified tax professional in your jurisdiction."
+      },
+      {
+        "q": "How is the kit different from the free calculators?",
+        "a": "The free tools answer one question at a time. The ledger keeps your unit-level rent roll, categorized expenses, cash flow and reserve plan in one linked offline file, so you are not rebuilding the same month from scratch every time you want a number."
+      }
+    ],
+    "buyTitle": "Get the DoorYield Rental Income & Expense Spreadsheet Kit",
+    "buyLead": "Everything you need to track rent, expenses, cash flow and reserves across your small portfolio — without a monthly subscription or a pile of receipts.",
+    "buyBullets": [
+      "4-tab rent roll, expense ledger, cash flow and reserve workbook (.xlsx)",
+      "Chart of accounts starter (.csv) and two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "rental-cashflow-calculator",
+      "name": "Rental Net Cash Flow & NOI Calculator",
+      "navLabel": "Cash Flow Calculator",
+      "navHint": "NOI, DSCR and monthly cash flow",
+      "cardTitle": "Rental Net Cash Flow & NOI Calculator",
+      "cardDescription": "Add rent, operating costs, vacancy, reserves and debt service to see monthly cash flow, NOI and DSCR.",
+      "cardCta": "Run the numbers",
+      "icon": "home",
+      "seoTitle": "Rental Net Cash Flow & NOI Calculator (Free) | DoorYield",
+      "seoDescription": "Free rental property cash flow calculator: enter rent, vacancy, taxes, insurance, management, maintenance, capex reserves and debt service to see NOI, cash flow and DSCR.",
+      "eyebrow": "Free landlord tool",
+      "heroTitle": "Rental Net Cash Flow & NOI Calculator",
+      "heroLead": "See what a rental really produces after operating costs, reserves and debt service.",
+      "metaPills": [
+        "No sign-up",
+        "NOI + DSCR",
+        "Works on mobile"
+      ],
+      "intro": "Monthly rent is not monthly profit. This calculator starts with gross potential income, applies vacancy, subtracts operating expenses to reach NOI, then deducts debt service and capital reserves to show real cash flow and DSCR.",
+      "formulaTitle": "The rental cash flow formula",
+      "formulaLead": "NOI measures the property before financing. Cash flow measures what reaches your bank account after every recurring outflow.",
+      "formulas": [
+        {
+          "label": "Effective gross income",
+          "code": "(Rent + Other income) × (1 − Vacancy % ÷ 100)",
+          "note": "Vacancy covers vacancy and loss-to-lease; other income includes laundry, parking and fees."
+        },
+        {
+          "label": "Operating expenses",
+          "code": "Taxes/12 + Insurance/12 + HOA + Management % + Maintenance + Utilities",
+          "note": "Excludes debt service and capital reserves so NOI stays comparable."
+        },
+        {
+          "label": "Net operating income",
+          "code": "Effective gross income − Operating expenses",
+          "note": "The property-level profit before loans and income tax."
+        },
+        {
+          "label": "Monthly cash flow",
+          "code": "NOI − Debt service − Capital reserve",
+          "note": "What is left for the owner after the loan payment and funding future repairs."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Gross potential income",
+            "Rent + other income",
+            "$2,400 + $75 = $2,475"
+          ],
+          [
+            "Effective gross income",
+            "$2,475 × (1 − 6%)",
+            "$2,326.50"
+          ],
+          [
+            "Operating expenses",
+            "$300 tax + $100 insurance + $198 management + $180 maintenance + $75 utilities",
+            "$853.00"
+          ],
+          [
+            "Net operating income",
+            "$2,326.50 − $853.00",
+            "$1,473.50"
+          ],
+          [
+            "DSCR",
+            "$1,473.50 ÷ $1,250",
+            "1.18"
+          ],
+          [
+            "Monthly cash flow",
+            "$1,473.50 − $1,250 − $150 reserve",
+            "$73.50"
+          ],
+          [
+            "Annual cash flow",
+            "$73.50 × 12",
+            "$882"
+          ]
+        ]
+      },
+      "howToTitle": "How to model a rental without fooling yourself",
+      "steps": [
+        "Start with realistic rent and other income, then apply a vacancy rate that matches your market and tenant turnover.",
+        "Use last year's tax bill, insurance premium and HOA dues rather than round numbers.",
+        "Include management even if you self-manage; your time has a replacement cost, and the number keeps the property comparable.",
+        "Fund a capital reserve for roof, HVAC, water heater and interior refresh instead of waiting for a failure.",
+        "Keep debt service separate. NOI tells you how the property performs; cash flow tells you what the loan leaves."
+      ],
+      "notes": [
+        {
+          "heading": "NOI is not cash flow",
+          "body": "Net operating income is the property's income after operating expenses but before debt service and capital reserves. Lenders and buyers use NOI because it ignores how the purchase was financed. Cash flow is what remains after the mortgage and reserves, which is the number that pays your personal bills. Confusing the two makes a heavily leveraged property look better than it is or a free-and-clear property look worse."
+        },
+        {
+          "heading": "DSCR: the lender's safety check",
+          "body": "Debt service coverage ratio divides NOI by annual debt service. A DSCR of 1.20 means NOI covers the loan payment 1.2 times. Many lenders look for 1.20–1.35 on small rental loans, depending on the property and the lender. Below 1.0, the property is relying on your other income to make the payment."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good cash flow per unit?",
+          "a": "There is no universal number because markets and price points differ. A common planning target is $150–$300 per unit per month after debt service and reserves, but some strong-appreciation markets run lower and cash-flow markets run higher. What matters is that your reserve and vacancy numbers are realistic."
+        },
+        {
+          "q": "How do I calculate NOI on a rental?",
+          "a": "Add rent and other income, subtract a vacancy allowance, then subtract operating expenses such as property tax, insurance, management, maintenance, utilities and HOA dues. Do not subtract the mortgage payment or capital reserves when calculating NOI."
+        },
+        {
+          "q": "Should I include property management if I manage the unit myself?",
+          "a": "Include a management line even when you self-manage. It shows the true economics of the property, helps you compare it with professionally managed properties and prices your own time if you later hand it over. You can set it to zero for a personal cash-flow view, but keep that view separate from the investment analysis."
+        }
+      ],
+      "calc": {
+        "title": "Rental Net Cash Flow & NOI Calculator",
+        "subtitle": "Income, operating costs, reserves and debt service in one view.",
+        "kicker": "Monthly cash flow",
+        "note": "NOI is calculated before debt service and capital reserves. Cash flow subtracts both so you see money left after funding future repairs.",
+        "presets": [
+          {
+            "key": "single-family",
+            "label": "Single-family rental",
+            "values": {
+              "monthlyRent": 2400,
+              "otherIncome": 75,
+              "vacancyRatePct": 6,
+              "annualTaxes": 3600,
+              "insuranceAnnual": 1200,
+              "hoaMonthly": 0,
+              "managementPct": 8,
+              "maintenanceMonthly": 180,
+              "utilitiesMonthly": 75,
+              "capexReserveMonthly": 150,
+              "debtServiceMonthly": 1250
+            }
+          },
+          {
+            "key": "duplex",
+            "label": "Duplex · two units",
+            "values": {
+              "monthlyRent": 3250,
+              "otherIncome": 120,
+              "vacancyRatePct": 7,
+              "annualTaxes": 4800,
+              "insuranceAnnual": 1850,
+              "hoaMonthly": 0,
+              "managementPct": 8,
+              "maintenanceMonthly": 280,
+              "utilitiesMonthly": 160,
+              "capexReserveMonthly": 260,
+              "debtServiceMonthly": 1900
+            }
+          },
+          {
+            "key": "small-condo",
+            "label": "Small condo · HOA",
+            "values": {
+              "monthlyRent": 1850,
+              "otherIncome": 0,
+              "vacancyRatePct": 5,
+              "annualTaxes": 2300,
+              "insuranceAnnual": 650,
+              "hoaMonthly": 275,
+              "managementPct": 7,
+              "maintenanceMonthly": 90,
+              "utilitiesMonthly": 0,
+              "capexReserveMonthly": 120,
+              "debtServiceMonthly": 1050
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "monthlyRent",
+            "label": "Monthly rent",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "otherIncome",
+            "label": "Other income / month",
+            "type": "number",
+            "default": 75,
+            "min": 0,
+            "step": 5,
+            "prefix": "$",
+            "hint": "Laundry, parking, pet rent, fees"
+          },
+          {
+            "key": "vacancyRatePct",
+            "label": "Vacancy rate",
+            "type": "range",
+            "default": 6,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "annualTaxes",
+            "label": "Property taxes / year",
+            "type": "number",
+            "default": 3600,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "insuranceAnnual",
+            "label": "Insurance / year",
+            "type": "number",
+            "default": 1200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "hoaMonthly",
+            "label": "HOA dues / month",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          },
+          {
+            "key": "managementPct",
+            "label": "Management fee",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 15,
+            "step": 1,
+            "unit": "%",
+            "hint": "Percent of gross potential income"
+          },
+          {
+            "key": "maintenanceMonthly",
+            "label": "Maintenance / month",
+            "type": "number",
+            "default": 180,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          },
+          {
+            "key": "utilitiesMonthly",
+            "label": "Owner-paid utilities / month",
+            "type": "number",
+            "default": 75,
+            "min": 0,
+            "step": 10,
+            "prefix": "$"
+          },
+          {
+            "key": "capexReserveMonthly",
+            "label": "Capital reserve / month",
+            "type": "number",
+            "default": 150,
+            "min": 0,
+            "step": 10,
+            "prefix": "$",
+            "hint": "Roof, HVAC, water heater and refresh fund"
+          },
+          {
+            "key": "debtServiceMonthly",
+            "label": "Debt service / month",
+            "type": "number",
+            "default": 1250,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Principal + interest; 0 if owned free and clear"
+          }
+        ],
+        "compute": "var gross=Math.max(0,Number(v.monthlyRent))+Math.max(0,Number(v.otherIncome));var egi=gross*(1-Math.max(0,Math.min(100,Number(v.vacancyRatePct)))/100);var opex=Math.max(0,Number(v.annualTaxes))/12+Math.max(0,Number(v.insuranceAnnual))/12+Math.max(0,Number(v.hoaMonthly))+gross*Math.max(0,Number(v.managementPct))/100+Math.max(0,Number(v.maintenanceMonthly))+Math.max(0,Number(v.utilitiesMonthly));var noi=egi-opex;var debt=Math.max(0,Number(v.debtServiceMonthly));var capex=Math.max(0,Number(v.capexReserveMonthly));var cashFlow=noi-debt-capex;var dscr=debt>0?noi/debt:0;var expenseRatio=egi>0?opex/egi*100:0;var annualCashFlow=cashFlow*12;return {cashFlow:cashFlow,noi:noi,dscr:dscr,annualCashFlow:annualCashFlow,grossPotential:gross,effectiveGross:egi,opex:opex,debtService:debt,capexReserve:capex,expenseRatio:expenseRatio};",
+        "results": [
+          {
+            "key": "cashFlow",
+            "label": "Monthly cash flow",
+            "format": "currency",
+            "digits": 2,
+            "sub": "After operating costs, debt service and reserves"
+          },
+          {
+            "key": "noi",
+            "label": "Net operating income",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Before debt service and capital reserves"
+          },
+          {
+            "key": "dscr",
+            "label": "DSCR",
+            "format": "number",
+            "digits": 2,
+            "sub": "NOI divided by debt service"
+          },
+          {
+            "key": "annualCashFlow",
+            "label": "Annual cash flow",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Monthly cash flow × 12"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "effectiveGross",
+            "label": "Effective gross income",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "opex",
+            "label": "Operating expenses",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "noi",
+            "label": "Net operating income",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "debtService",
+            "label": "Debt service",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "capexReserve",
+            "label": "Capital reserve",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "cashFlow",
+            "label": "Monthly cash flow",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.dscr > 0 && m.dscr < 1.2",
+            "level": "warn",
+            "text": "DSCR is below 1.20. Many small rental lenders look for 1.20–1.35, and a thin DSCR leaves little room for a vacancy or a rate reset."
+          },
+          {
+            "when": "v.vacancyRatePct > 8",
+            "level": "warn",
+            "text": "A vacancy assumption above 8% is conservative. Keep it if your market has long turnovers or seasonal demand; otherwise check it against the last two years of actuals."
+          },
+          {
+            "when": "m.expenseRatio > 45",
+            "level": "warn",
+            "text": "Operating expenses are above 45% of effective gross income. Check for one-off repairs, high HOA dues or management fees that are above your market."
+          },
+          {
+            "when": "m.cashFlow > 0",
+            "level": "ok",
+            "text": "Positive cash flow after reserves. Keep the reserve funded every month, even when the bank account looks comfortable."
+          }
+        ],
+        "copy": {
+          "title": "DOORYIELD — RENTAL CASH FLOW SUMMARY",
+          "lines": [
+            "Gross potential income: {grossPotential} ({monthlyRent} rent + {otherIncome} other)",
+            "Effective gross income (after {vacancyRatePct}% vacancy): {effectiveGross}",
+            "Operating expenses: {opex}",
+            "Net operating income: {noi}",
+            "Debt service: {debtService}",
+            "Capital reserve: {capexReserve}",
+            "Monthly cash flow: {cashFlow}",
+            "DSCR: {dscr} · Expense ratio: {expenseRatio}%"
+          ],
+          "footer": "Estimate only. Confirm loan terms, insurance and property tax with your lender and local records."
+        }
+      }
+    },
+    {
+      "slug": "cap-rate-calculator",
+      "name": "Cap Rate & Cash-on-Cash Return Calculator",
+      "navLabel": "Cap Rate Calculator",
+      "navHint": "Purchase returns and leverage",
+      "cardTitle": "Cap Rate & Cash-on-Cash Return Calculator",
+      "cardDescription": "Compare cap rate, cash-on-cash return and cash flow for a rental purchase with real costs.",
+      "cardCta": "Test a deal",
+      "icon": "chart",
+      "seoTitle": "Cap Rate & Cash-on-Cash Return Calculator (Free) | DoorYield",
+      "seoDescription": "Free rental property return calculator: enter purchase price, rehab, closing costs, NOI, loan terms and cash invested to see cap rate, cash-on-cash return and cash flow.",
+      "eyebrow": "Free deal-screening tool",
+      "heroTitle": "Cap Rate & Cash-on-Cash Return Calculator",
+      "heroLead": "Compare the unlevered yield of a property with the return on the cash you actually invest.",
+      "metaPills": [
+        "No sign-up",
+        "Cap rate + CoC",
+        "Works on mobile"
+      ],
+      "intro": "Cap rate and cash-on-cash return answer different questions. Cap rate shows how the property performs before financing; cash-on-cash shows how hard your down payment and closing cash work after the loan. This calculator shows both from one set of inputs.",
+      "formulaTitle": "The purchase-return formulas",
+      "formulaLead": "Both returns start from NOI. The difference is the denominator: purchase price for cap rate, cash invested for cash-on-cash.",
+      "formulas": [
+        {
+          "label": "All-in purchase price",
+          "code": "Purchase price + Rehab + (Purchase price × Closing costs % ÷ 100)",
+          "note": "Acquisition costs belong in the basis when you compare returns."
+        },
+        {
+          "label": "Cap rate",
+          "code": "NOI ÷ All-in purchase price × 100",
+          "note": "A property-level yield before debt service."
+        },
+        {
+          "label": "Annual debt service",
+          "code": "Loan × Monthly rate × 12 ÷ (Payments remaining)",
+          "note": "Calculated from loan amount, interest rate and amortization term."
+        },
+        {
+          "label": "Cash-on-cash return",
+          "code": "(NOI − Annual debt service) ÷ Cash invested × 100",
+          "note": "Cash invested is the down payment on the all-in basis; if you pay closing costs separately in cash, add them."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Gross annual income",
+            "($2,400 + $75) × 12",
+            "$29,700"
+          ],
+          [
+            "Effective gross income",
+            "$29,700 × (1 − 6%)",
+            "$27,918"
+          ],
+          [
+            "NOI",
+            "$27,918 − $9,800 operating expenses",
+            "$18,118"
+          ],
+          [
+            "All-in purchase price",
+            "$235,000 + $12,000 + $5,875 closing",
+            "$252,875"
+          ],
+          [
+            "Cap rate",
+            "$18,118 ÷ $252,875 × 100",
+            "7.16%"
+          ],
+          [
+            "Down payment",
+            "$252,875 × 25%",
+            "$63,219"
+          ],
+          [
+            "Annual debt service",
+            "$189,656 loan at 6.5% for 30 years",
+            "$14,386"
+          ],
+          [
+            "Cash-on-cash return",
+            "($18,118 − $14,386) ÷ $63,219 × 100",
+            "5.90%"
+          ]
+        ]
+      },
+      "howToTitle": "How to screen a rental purchase in ten minutes",
+      "steps": [
+        "Use the actual contract price and add rehab, make-ready and closing costs to get the all-in basis.",
+        "Replace the seller's pro forma rent with market rent from two or three comparable rentals, then apply a realistic vacancy rate.",
+        "Build operating expenses from tax records, an insurance quote and local management and maintenance rates, not rounded guesses.",
+        "Enter the lender's rate, term and required down payment to see annual debt service and cash flow.",
+        "Compare cap rate with the neighborhood and cash-on-cash with your alternative uses of the same cash."
+      ],
+      "notes": [
+        {
+          "heading": "What cap rate can and cannot tell you",
+          "body": "Cap rate is a quick comparison tool for similar properties in similar markets. It ignores financing, future rent growth, tax benefits and the condition of the building. A higher cap rate is not automatically a better deal; it often reflects older systems, weaker tenant demand or expenses the seller has understated. Use it as a first filter, then verify the income and expense lines."
+        },
+        {
+          "heading": "How leverage moves cash-on-cash",
+          "body": "When the loan's interest rate is below the property's cap rate, leverage can lift cash-on-cash above the cap rate. When debt service is high or the loan rate approaches the cap rate, leverage magnifies a thin cash flow and can turn a positive property-level yield into negative cash flow. The calculator shows both so you can see which effect is at work."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a good cap rate for a small rental?",
+          "a": "It depends on the market and the risk. Higher cap rates often come with older buildings, weaker tenant demand or higher operating costs. Compare the cap rate with similar properties in the same neighborhood and check that the expenses you used are realistic rather than the seller's pro forma."
+        },
+        {
+          "q": "Why is my cash-on-cash return different from the cap rate?",
+          "a": "Cap rate uses the all-in purchase price as the denominator and ignores the loan. Cash-on-cash uses the cash you actually invested as the denominator and subtracts debt service from NOI. Leverage can raise cash-on-cash above cap rate when the loan rate is below the property's yield, and lower it when debt service is heavy."
+        },
+        {
+          "q": "Should closing costs and rehab be included in the return calculations?",
+          "a": "Yes, for a realistic screening. Closing costs, rehab and make-ready spending are part of what you pay to own the income stream. This calculator adds them to the all-in price and lets the loan apply to that total, which mirrors how many small rental loans are structured."
+        }
+      ],
+      "calc": {
+        "title": "Cap Rate & Cash-on-Cash Return Calculator",
+        "subtitle": "Purchase basis, NOI and loan terms to returns and cash flow.",
+        "kicker": "Cap rate",
+        "note": "All-in price includes purchase price, rehab and closing costs. Cash invested is the down payment on that all-in basis.",
+        "presets": [
+          {
+            "key": "small-rental",
+            "label": "Small rental purchase",
+            "values": {
+              "purchasePrice": 235000,
+              "rehabCost": 12000,
+              "closingCostsPct": 2.5,
+              "monthlyRent": 2400,
+              "otherIncomeMonthly": 75,
+              "vacancyPct": 6,
+              "annualOperatingExpenses": 9800,
+              "downPaymentPct": 25,
+              "interestRatePct": 6.5,
+              "loanTermYears": 30
+            }
+          },
+          {
+            "key": "value-add-duplex",
+            "label": "Value-add duplex",
+            "values": {
+              "purchasePrice": 310000,
+              "rehabCost": 45000,
+              "closingCostsPct": 2.5,
+              "monthlyRent": 3900,
+              "otherIncomeMonthly": 120,
+              "vacancyPct": 7,
+              "annualOperatingExpenses": 15200,
+              "downPaymentPct": 25,
+              "interestRatePct": 6.75,
+              "loanTermYears": 30
+            }
+          },
+          {
+            "key": "cash-condo",
+            "label": "Condo · 30% down",
+            "values": {
+              "purchasePrice": 195000,
+              "rehabCost": 4000,
+              "closingCostsPct": 2,
+              "monthlyRent": 1850,
+              "otherIncomeMonthly": 0,
+              "vacancyPct": 5,
+              "annualOperatingExpenses": 9200,
+              "downPaymentPct": 30,
+              "interestRatePct": 6.25,
+              "loanTermYears": 30
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "purchasePrice",
+            "label": "Purchase price",
+            "type": "number",
+            "default": 235000,
+            "min": 0,
+            "step": 5000,
+            "prefix": "$"
+          },
+          {
+            "key": "rehabCost",
+            "label": "Rehab / make-ready",
+            "type": "number",
+            "default": 12000,
+            "min": 0,
+            "step": 1000,
+            "prefix": "$"
+          },
+          {
+            "key": "closingCostsPct",
+            "label": "Closing costs",
+            "type": "range",
+            "default": 2.5,
+            "min": 0,
+            "max": 6,
+            "step": 0.5,
+            "unit": "%",
+            "hint": "Percent of purchase price"
+          },
+          {
+            "key": "monthlyRent",
+            "label": "Monthly rent",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "otherIncomeMonthly",
+            "label": "Other income / month",
+            "type": "number",
+            "default": 75,
+            "min": 0,
+            "step": 5,
+            "prefix": "$"
+          },
+          {
+            "key": "vacancyPct",
+            "label": "Vacancy",
+            "type": "range",
+            "default": 6,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "annualOperatingExpenses",
+            "label": "Operating expenses / year",
+            "type": "number",
+            "default": 9800,
+            "min": 0,
+            "step": 100,
+            "prefix": "$",
+            "hint": "Taxes, insurance, management, maintenance, utilities, HOA"
+          },
+          {
+            "key": "downPaymentPct",
+            "label": "Down payment",
+            "type": "range",
+            "default": 25,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%",
+            "hint": "Percent of the all-in purchase price"
+          },
+          {
+            "key": "interestRatePct",
+            "label": "Interest rate",
+            "type": "number",
+            "default": 6.5,
+            "min": 0,
+            "max": 15,
+            "step": 0.125,
+            "unit": "%"
+          },
+          {
+            "key": "loanTermYears",
+            "label": "Loan term",
+            "type": "number",
+            "default": 30,
+            "min": 5,
+            "max": 40,
+            "step": 1,
+            "unit": "yr"
+          }
+        ],
+        "compute": "var purchase=Math.max(0,Number(v.purchasePrice)),rehab=Math.max(0,Number(v.rehabCost)),closingPct=Math.max(0,Number(v.closingCostsPct));var allIn=purchase+rehab+purchase*closingPct/100;var grossAnnual=(Math.max(0,Number(v.monthlyRent))+Math.max(0,Number(v.otherIncomeMonthly)))*12;var egi=grossAnnual*(1-Math.max(0,Math.min(100,Number(v.vacancyPct)))/100);var noi=egi-Math.max(0,Number(v.annualOperatingExpenses));var capRate=allIn>0?noi/allIn*100:0;var downPct=Math.min(100,Math.max(0,Number(v.downPaymentPct)));var downPayment=allIn*downPct/100;var loan=Math.max(0,allIn-downPayment);var rate=Math.max(0,Number(v.interestRatePct))/100/12;var n=Math.max(1,Math.round(Number(v.loanTermYears)*12));var monthlyDebt=loan>0?(rate>0?loan*rate/(1-Math.pow(1+rate,-n)):loan/n):0;var annualDebt=monthlyDebt*12;var cashFlow=noi-annualDebt;var cashInvested=downPayment;var cashOnCash=cashInvested>0?cashFlow/cashInvested*100:0;var monthlyCashFlow=cashFlow/12;return {capRate:capRate,cashOnCash:cashOnCash,annualCashFlow:cashFlow,monthlyCashFlow:monthlyCashFlow,noi:noi,effectiveGrossAnnual:egi,allInPrice:allIn,downPayment:downPayment,loanAmount:loan,annualDebtService:annualDebt,cashInvested:cashInvested};",
+        "results": [
+          {
+            "key": "capRate",
+            "label": "Cap rate",
+            "format": "percent",
+            "digits": 2,
+            "sub": "NOI divided by all-in purchase price"
+          },
+          {
+            "key": "cashOnCash",
+            "label": "Cash-on-cash return",
+            "format": "percent",
+            "digits": 2,
+            "sub": "Cash flow divided by cash invested"
+          },
+          {
+            "key": "annualCashFlow",
+            "label": "Annual cash flow",
+            "format": "currency",
+            "digits": 0,
+            "sub": "NOI minus annual debt service"
+          },
+          {
+            "key": "noi",
+            "label": "Net operating income",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Before debt service"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "effectiveGrossAnnual",
+            "label": "Effective gross income / year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "noi",
+            "label": "Net operating income",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "allInPrice",
+            "label": "All-in purchase price",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "loanAmount",
+            "label": "Loan amount",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "annualDebtService",
+            "label": "Annual debt service",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "cashInvested",
+            "label": "Cash invested",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.capRate > 0 && m.capRate < 5.5",
+            "level": "warn",
+            "text": "A cap rate below 5.5% leaves little margin if expenses rise or rents flatten. Make sure the plan does not depend on aggressive appreciation to justify the price."
+          },
+          {
+            "when": "m.cashOnCash < 3",
+            "level": "warn",
+            "text": "Cash-on-cash return is below 3%. Check debt service, vacancy and operating expenses; a small change in any of them can turn cash flow negative."
+          },
+          {
+            "when": "v.downPaymentPct < 20",
+            "level": "info",
+            "text": "Below 20% down, mortgage insurance or stricter lender terms may apply depending on the loan type. Confirm the real cash needed to close."
+          },
+          {
+            "when": "m.annualCashFlow > 0",
+            "level": "ok",
+            "text": "Positive annual cash flow after debt service. Stress-test it with a two-month vacancy and a 1% rate increase before you commit."
+          }
+        ],
+        "copy": {
+          "title": "DOORYIELD — PURCHASE RETURN SNAPSHOT",
+          "lines": [
+            "Purchase: {purchasePrice} price + {rehabCost} rehab + {closingCostsPct}% closing = {allInPrice} all-in",
+            "Rent: {monthlyRent}/month + {otherIncomeMonthly} other · vacancy {vacancyPct}%",
+            "Effective gross income: {effectiveGrossAnnual}/year",
+            "NOI: {noi}/year",
+            "Cap rate: {capRate}%",
+            "Loan: {loanAmount} at {interestRatePct}% for {loanTermYears} years · annual debt service {annualDebtService}",
+            "Cash invested: {cashInvested}",
+            "Cash-on-cash return: {cashOnCash}% · annual cash flow {annualCashFlow}"
+          ],
+          "footer": "Screening estimate only. Confirm loan quotes, insurance, taxes and operating expenses during due diligence."
+        }
+      }
+    },
+    {
+      "slug": "vacancy-impact-calculator",
+      "name": "Vacancy & Turnover Cost Calculator",
+      "navLabel": "Vacancy Cost Calculator",
+      "navHint": "Lost rent, turn time and recovery",
+      "cardTitle": "Vacancy & Turnover Cost Calculator",
+      "cardDescription": "Price the real cost of a vacant unit: lost rent, turnover days, make-ready, marketing and months to recover.",
+      "cardCta": "Cost a vacancy",
+      "icon": "calendar",
+      "seoTitle": "Rental Vacancy & Turnover Cost Calculator (Free) | DoorYield",
+      "seoDescription": "Free rental vacancy cost calculator: estimate lost rent, turnover downtime, make-ready costs, marketing and the effective monthly rent after a vacancy.",
+      "eyebrow": "Free turnover tool",
+      "heroTitle": "Vacancy & Turnover Cost Calculator",
+      "heroLead": "Add up the real cost of a vacant unit — and see how long it takes to earn it back.",
+      "metaPills": [
+        "No sign-up",
+        "Lost rent + turn time",
+        "Works on mobile"
+      ],
+      "intro": "A vacant unit costs more than the weeks it sits empty. Turnover work, cleaning, painting, marketing and lost rent all land in the same gap. This calculator totals the true vacancy cost and shows the effective monthly rent across a tenancy.",
+      "formulaTitle": "The vacancy cost formula",
+      "formulaLead": "Vacancy cost combines rent you did not collect, rent lost during the turn, make-ready spending and leasing costs.",
+      "formulas": [
+        {
+          "label": "Lost rent during vacancy",
+          "code": "Monthly rent ÷ 30.44 × Vacancy days",
+          "note": "Use average month length to convert weeks or days into rent."
+        },
+        {
+          "label": "Lost rent during turnover",
+          "code": "Monthly rent ÷ 30.44 × Turn days",
+          "note": "Days between the old tenant moving out and the new lease starting."
+        },
+        {
+          "label": "Direct turnover cost",
+          "code": "Make-ready + Marketing",
+          "note": "Cleaning, paint, repairs, listing fees and any leasing incentive."
+        },
+        {
+          "label": "Total vacancy cost",
+          "code": "Lost rent during vacancy + Lost rent during turnover + Direct cost",
+          "note": "The full cost of the gap between tenants."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Vacant days",
+            "6 weeks × 7",
+            "42 days"
+          ],
+          [
+            "Lost rent during vacancy",
+            "$2,400 ÷ 30.44 × 42",
+            "$3,311.43"
+          ],
+          [
+            "Turn days",
+            "21 days",
+            "21 days"
+          ],
+          [
+            "Lost rent during turnover",
+            "$2,400 ÷ 30.44 × 21",
+            "$1,655.72"
+          ],
+          [
+            "Direct turnover cost",
+            "$650 make-ready + $250 marketing",
+            "$900.00"
+          ],
+          [
+            "Total vacancy cost",
+            "$3,311.43 + $1,655.72 + $900.00",
+            "$5,867.15"
+          ],
+          [
+            "Break-even months",
+            "$5,867.15 ÷ $2,400",
+            "2.4 months"
+          ],
+          [
+            "Effective monthly rent over 24 months",
+            "($2,400 × 24 − $5,867.15) ÷ 24",
+            "$2,155.54"
+          ]
+        ]
+      },
+      "howToTitle": "How to price a vacancy before it happens",
+      "steps": [
+        "Pull your actual average days vacant and average turn days from the last two or three tenancies.",
+        "List make-ready costs by trade: cleaning, paint, drywall, flooring, locks, landscaping and any appliance replacement.",
+        "Add marketing and leasing costs, including listing photos, signs, application platforms and any rent concession.",
+        "Compare the total with the monthly rent to see how many months of full occupancy it takes to recover.",
+        "Use the effective monthly rent when you compare a long-tenancy renewal with a tenant who pays slightly more but turns over faster."
+      ],
+      "notes": [
+        {
+          "heading": "Cheap rent is not always the expensive choice",
+          "body": "A tenant who pays $100 below market but stays three years can be cheaper than a tenant at full market who leaves every twelve months. A turnover consumes painting, cleaning, marketing and several weeks of lost rent. This calculator lets you put a number on that gap instead of arguing from instinct."
+        },
+        {
+          "heading": "Turn time is the quiet cost",
+          "body": "Most landlords count the days the unit is advertised and forget the days spent painting, repairing and cleaning after the old tenant leaves. Those turn days also earn zero rent. Track the date the keys come back and the date the new lease starts; the difference is usually a bigger cost than the make-ready invoice."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I calculate the cost of a vacant rental?",
+          "a": "Add the rent lost during the vacant days, the rent lost during the make-ready and turn days, and the direct costs of cleaning, repairs, marketing and leasing. The total is the real cost of the gap between tenants, not just the advertised weeks on the listing."
+        },
+        {
+          "q": "What is a normal turnover time for a small rental?",
+          "a": "A simple repaint and clean can take 7–14 days; flooring, drywall or appliance work can push it to three weeks or more. Track your own turn times by unit and season, because the average is far more useful than a generic rule."
+        },
+        {
+          "q": "Should I raise rent if it causes a vacancy?",
+          "a": "Test it. If a $75 increase causes one extra month of vacancy, the increase needs about 15 months of full occupancy just to recover that month of lost rent, before turn costs. Run both scenarios with your real numbers and decide based on your local market and tenant pool."
+        }
+      ],
+      "calc": {
+        "title": "Vacancy & Turnover Cost Calculator",
+        "subtitle": "Lost rent, turnover time and direct costs in one total.",
+        "kicker": "Vacancy cost",
+        "note": "Vacancy weeks and turn days are converted with a 30.44-day average month.",
+        "presets": [
+          {
+            "key": "standard-turn",
+            "label": "Standard apartment turn",
+            "values": {
+              "monthlyRent": 2400,
+              "vacancyWeeks": 6,
+              "turnDays": 21,
+              "makeReadyCost": 650,
+              "marketingCost": 250,
+              "expectedTenancyMonths": 24
+            }
+          },
+          {
+            "key": "fast-lease",
+            "label": "Fast lease-up",
+            "values": {
+              "monthlyRent": 2100,
+              "vacancyWeeks": 2,
+              "turnDays": 10,
+              "makeReadyCost": 350,
+              "marketingCost": 120,
+              "expectedTenancyMonths": 18
+            }
+          },
+          {
+            "key": "slow-turn",
+            "label": "Slow paint + flooring",
+            "values": {
+              "monthlyRent": 2750,
+              "vacancyWeeks": 10,
+              "turnDays": 45,
+              "makeReadyCost": 2400,
+              "marketingCost": 400,
+              "expectedTenancyMonths": 36
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "monthlyRent",
+            "label": "Monthly rent",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "vacancyWeeks",
+            "label": "Weeks vacant",
+            "type": "range",
+            "default": 6,
+            "min": 0,
+            "max": 26,
+            "step": 1,
+            "unit": "wk",
+            "hint": "Days advertised or sitting empty"
+          },
+          {
+            "key": "turnDays",
+            "label": "Turnover days",
+            "type": "number",
+            "default": 21,
+            "min": 0,
+            "max": 120,
+            "step": 1,
+            "unit": "d",
+            "hint": "Between move-out and new lease start"
+          },
+          {
+            "key": "makeReadyCost",
+            "label": "Make-ready cost",
+            "type": "number",
+            "default": 650,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Cleaning, paint, repairs, flooring"
+          },
+          {
+            "key": "marketingCost",
+            "label": "Marketing & leasing",
+            "type": "number",
+            "default": 250,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "expectedTenancyMonths",
+            "label": "Expected tenancy",
+            "type": "number",
+            "default": 24,
+            "min": 1,
+            "max": 120,
+            "step": 1,
+            "unit": "mo"
+          }
+        ],
+        "compute": "var rent=Math.max(0,Number(v.monthlyRent)),weeks=Math.max(0,Number(v.vacancyWeeks)),days=Math.max(0,Number(v.turnDays)),make=Math.max(0,Number(v.makeReadyCost)),mkt=Math.max(0,Number(v.marketingCost)),tenancy=Math.max(1,Number(v.expectedTenancyMonths));var daily=rent/30.44;var lostRent=daily*weeks*7;var turnLoss=daily*days;var direct=make+mkt;var total=lostRent+turnLoss+direct;var monthlyOccupied=rent*tenancy;var effective=(monthlyOccupied-total)/tenancy;var breakEvenMonths=rent>0?total/rent:0;var totalDays=weeks*7+days;var vacancyRate=tenancy*30.44>0?totalDays/(tenancy*30.44)*100:0;var annualized=tenancy>0?total/tenancy*12:0;return {totalVacancyCost:total,effectiveMonthlyRent:effective,breakEvenMonths:breakEvenMonths,vacancyRatePct:vacancyRate,lostRent:lostRent,turnLoss:turnLoss,directCost:direct,annualizedCost:annualized};",
+        "results": [
+          {
+            "key": "totalVacancyCost",
+            "label": "Total vacancy cost",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Lost rent + turnover rent + direct costs"
+          },
+          {
+            "key": "effectiveMonthlyRent",
+            "label": "Effective monthly rent",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Average rent across the expected tenancy"
+          },
+          {
+            "key": "breakEvenMonths",
+            "label": "Recovery time",
+            "format": "number",
+            "digits": 1,
+            "sub": "Months of full rent to recover the gap"
+          },
+          {
+            "key": "vacancyRatePct",
+            "label": "Vacancy + turn share",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Empty and turn days over the tenancy"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "lostRent",
+            "label": "Lost rent during vacancy",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "turnLoss",
+            "label": "Lost rent during turnover",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "directCost",
+            "label": "Make-ready + marketing",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "totalVacancyCost",
+            "label": "Total vacancy cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "annualizedCost",
+            "label": "Annualized cost per tenancy",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "breakEvenMonths",
+            "label": "Break-even months",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.vacancyWeeks > 8",
+            "level": "warn",
+            "text": "More than eight weeks vacant is a pricing, marketing or condition signal. Check comparable rents, photos, showing access and the top three objections from prospects."
+          },
+          {
+            "when": "v.turnDays > 30",
+            "level": "warn",
+            "text": "Turn time above 30 days is expensive. Schedule trades before move-out and pre-order materials so the unit is not waiting on a painter or a flooring delivery."
+          },
+          {
+            "when": "m.breakEvenMonths > 3",
+            "level": "info",
+            "text": "The vacancy takes more than three months of rent to recover. Consider whether a faster turn or a small rent adjustment would reduce the total cost."
+          },
+          {
+            "when": "m.effectiveMonthlyRent < v.monthlyRent * 0.9",
+            "level": "warn",
+            "text": "The effective monthly rent is more than 10% below the headline rent once the vacancy is spread across the tenancy. Renewal terms and turnover speed matter as much as the asking rent."
+          }
+        ],
+        "copy": {
+          "title": "DOORYIELD — VACANCY COST SUMMARY",
+          "lines": [
+            "Monthly rent: {monthlyRent} · vacant {vacancyWeeks} weeks · turn {turnDays} days",
+            "Lost rent during vacancy: {lostRent}",
+            "Lost rent during turnover: {turnLoss}",
+            "Make-ready: {makeReadyCost} · marketing: {marketingCost}",
+            "Total vacancy cost: {totalVacancyCost}",
+            "Break-even recovery: {breakEvenMonths} months",
+            "Effective monthly rent over {expectedTenancyMonths} months: {effectiveMonthlyRent}"
+          ],
+          "footer": "Estimate only. Use your own turnover history and contractor quotes for decisions."
+        }
+      }
+    },
+    {
+      "slug": "maintenance-reserve-planner",
+      "name": "Rental Maintenance Reserve Planner",
+      "navLabel": "Reserve Planner",
+      "navHint": "Roof, HVAC, refresh funding",
+      "cardTitle": "Rental Maintenance Reserve Planner",
+      "cardDescription": "Turn future roof, HVAC, water heater and refresh costs into a monthly reserve target and coverage check.",
+      "cardCta": "Plan reserves",
+      "icon": "wallet",
+      "seoTitle": "Rental Maintenance Reserve Planner (Free) | DoorYield",
+      "seoDescription": "Free rental maintenance reserve calculator: budget monthly funding for roof, HVAC, water heater and interior refresh, plus a general reserve and months of coverage.",
+      "eyebrow": "Free reserve tool",
+      "heroTitle": "Rental Maintenance Reserve Planner",
+      "heroLead": "Convert future repair costs into a monthly reserve and see how many months of coverage you have.",
+      "metaPills": [
+        "No sign-up",
+        "Component schedule",
+        "Works on mobile"
+      ],
+      "intro": "Capital repairs are predictable over time even when the exact date is not. This planner spreads roof, HVAC, water heater and interior refresh costs across their service lives, adds a general repair reserve and checks how many months of your current savings cover the recommended funding.",
+      "formulaTitle": "How the reserve target is built",
+      "formulaLead": "Each component contributes its replacement cost divided by its expected life. The sum is a steady annual funding target, not a prediction of when the bill arrives.",
+      "formulas": [
+        {
+          "label": "Annual component reserve",
+          "code": "Replacement cost ÷ Expected life in years",
+          "note": "Straight-line funding before inflation and investment returns."
+        },
+        {
+          "label": "Monthly component total",
+          "code": "Total annual component reserve ÷ 12",
+          "note": "The amount to move into the reserve account each month."
+        },
+        {
+          "label": "General reserve",
+          "code": "Monthly rent × General reserve % ÷ 100",
+          "note": "Covers small repairs, turnovers and items not on the component list."
+        },
+        {
+          "label": "Recommended monthly reserve",
+          "code": "Monthly component total + General reserve",
+          "note": "Compare with your actual monthly transfer and current reserve balance."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Roof",
+            "$12,000 ÷ 25 years",
+            "$480 / year"
+          ],
+          [
+            "HVAC",
+            "$9,500 ÷ 18 years",
+            "$528 / year"
+          ],
+          [
+            "Water heater",
+            "$1,800 ÷ 12 years",
+            "$150 / year"
+          ],
+          [
+            "Interior refresh",
+            "$6,500 ÷ 8 years",
+            "$813 / year"
+          ],
+          [
+            "Component total",
+            "$480 + $528 + $150 + $813",
+            "$1,971 / year"
+          ],
+          [
+            "Monthly component funding",
+            "$1,971 ÷ 12",
+            "$164.25 / month"
+          ],
+          [
+            "General reserve",
+            "$2,400 rent × 6%",
+            "$144.00 / month"
+          ],
+          [
+            "Recommended monthly reserve",
+            "$164.25 + $144.00",
+            "$308.25 / month"
+          ]
+        ]
+      },
+      "howToTitle": "How to set up a maintenance reserve",
+      "steps": [
+        "List the big-ticket items that will fail or wear out during your ownership: roof, HVAC, water heater, flooring, windows, driveway and interior refresh.",
+        "Use local replacement quotes, not guesses, and a realistic remaining or expected life for each item.",
+        "Add a general reserve of 5–10% of monthly rent for small repairs and turnover work.",
+        "Open a separate savings account and transfer the monthly target on rent day, before any spending.",
+        "Review the plan annually and update costs, ages and the reserve balance."
+      ],
+      "notes": [
+        {
+          "heading": "Reserves are not optional savings",
+          "body": "A roof or an HVAC failure is not a surprise over a ten-year horizon; only the date is uncertain. Funding the reserve monthly turns a five-figure bill into a planned expense. Landlords who skip the reserve often borrow at the worst moment or delay a repair that protects the rent and the asset."
+        },
+        {
+          "heading": "Straight-line funding is a starting point",
+          "body": "The planner divides replacement cost by expected life. It ignores inflation, the return earned on the reserve account and the fact that a twenty-year-old roof might fail next year. Use it as a minimum monthly target, then adjust upward for components that are near the end of their life and for local contractor prices that rise faster than inflation."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much should a landlord set aside for maintenance?",
+          "a": "A common planning shortcut is 1% of property value per year for maintenance and capital repairs, but a component schedule is more accurate. A house with an aging roof and HVAC may need far more than a newer condo; the planner lets you set the real replacement costs and lives."
+        },
+        {
+          "q": "Should the reserve include capital expenditures like a roof?",
+          "a": "Yes. A maintenance reserve that only covers filters and paint will fail when the roof or HVAC is due. Separate operating repairs from capital components, but fund both from the same monthly set-aside or from clearly linked accounts."
+        },
+        {
+          "q": "Where should I keep the reserve money?",
+          "a": "Keep it in a separate, accessible savings account so it is not spent on ordinary operating costs. Liquidity matters more than chasing yield for a reserve that may be needed within a year, though a portion allocated to long-dated components can sit in a higher-yield account if the terms fit."
+        }
+      ],
+      "calc": {
+        "title": "Rental Maintenance Reserve Planner",
+        "subtitle": "Component lives, rent-based buffer and coverage months.",
+        "kicker": "Monthly reserve",
+        "note": "Enter replacement costs in today's dollars and expected service lives. The target is a steady funding amount, not a repair forecast.",
+        "presets": [
+          {
+            "key": "older-bungalow",
+            "label": "Older bungalow",
+            "values": {
+              "monthlyRent": 2400,
+              "currentReserve": 3000,
+              "roofCost": 12000,
+              "roofLife": 25,
+              "roofAge": 12,
+              "hvacCost": 9500,
+              "hvacLife": 18,
+              "hvacAge": 9,
+              "waterHeaterCost": 1800,
+              "waterHeaterLife": 12,
+              "waterHeaterAge": 7,
+              "refreshCost": 6500,
+              "refreshLife": 8,
+              "refreshAge": 4,
+              "generalReservePct": 8
+            }
+          },
+          {
+            "key": "newer-townhome",
+            "label": "Newer townhome",
+            "values": {
+              "monthlyRent": 2200,
+              "currentReserve": 6000,
+              "roofCost": 14000,
+              "roofLife": 30,
+              "roofAge": 4,
+              "hvacCost": 8000,
+              "hvacLife": 20,
+              "hvacAge": 3,
+              "waterHeaterCost": 1600,
+              "waterHeaterLife": 15,
+              "waterHeaterAge": 2,
+              "refreshCost": 6000,
+              "refreshLife": 10,
+              "refreshAge": 1,
+              "generalReservePct": 6
+            }
+          },
+          {
+            "key": "duplex",
+            "label": "Duplex · two roofs",
+            "values": {
+              "monthlyRent": 3250,
+              "currentReserve": 5200,
+              "roofCost": 22000,
+              "roofLife": 25,
+              "roofAge": 14,
+              "hvacCost": 16000,
+              "hvacLife": 18,
+              "hvacAge": 8,
+              "waterHeaterCost": 3200,
+              "waterHeaterLife": 12,
+              "waterHeaterAge": 5,
+              "refreshCost": 11000,
+              "refreshLife": 8,
+              "refreshAge": 3,
+              "generalReservePct": 7
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "monthlyRent",
+            "label": "Monthly rent",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "currentReserve",
+            "label": "Current reserve balance",
+            "type": "number",
+            "default": 3000,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "roofCost",
+            "label": "Roof replacement",
+            "type": "number",
+            "default": 12000,
+            "min": 0,
+            "step": 500,
+            "prefix": "$"
+          },
+          {
+            "key": "roofLife",
+            "label": "Roof life",
+            "type": "number",
+            "default": 25,
+            "min": 1,
+            "max": 50,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "roofAge",
+            "label": "Roof age",
+            "type": "number",
+            "default": 12,
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "hvacCost",
+            "label": "HVAC replacement",
+            "type": "number",
+            "default": 9500,
+            "min": 0,
+            "step": 250,
+            "prefix": "$"
+          },
+          {
+            "key": "hvacLife",
+            "label": "HVAC life",
+            "type": "number",
+            "default": 18,
+            "min": 1,
+            "max": 40,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "hvacAge",
+            "label": "HVAC age",
+            "type": "number",
+            "default": 9,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "waterHeaterCost",
+            "label": "Water heater",
+            "type": "number",
+            "default": 1800,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "waterHeaterLife",
+            "label": "Water heater life",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 30,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "waterHeaterAge",
+            "label": "Water heater age",
+            "type": "number",
+            "default": 7,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "refreshCost",
+            "label": "Interior refresh",
+            "type": "number",
+            "default": 6500,
+            "min": 0,
+            "step": 250,
+            "prefix": "$"
+          },
+          {
+            "key": "refreshLife",
+            "label": "Refresh life",
+            "type": "number",
+            "default": 8,
+            "min": 1,
+            "max": 25,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "refreshAge",
+            "label": "Refresh age",
+            "type": "number",
+            "default": 4,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "yr"
+          },
+          {
+            "key": "generalReservePct",
+            "label": "General reserve",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%",
+            "hint": "Percent of monthly rent for small repairs"
+          }
+        ],
+        "compute": "var rent=Math.max(0,Number(v.monthlyRent));var roof=Math.max(0,Number(v.roofCost))/Math.max(1,Number(v.roofLife));var hvac=Math.max(0,Number(v.hvacCost))/Math.max(1,Number(v.hvacLife));var wh=Math.max(0,Number(v.waterHeaterCost))/Math.max(1,Number(v.waterHeaterLife));var refresh=Math.max(0,Number(v.refreshCost))/Math.max(1,Number(v.refreshLife));var componentAnnual=roof+hvac+wh+refresh;var componentMonthly=componentAnnual/12;var general=rent*Math.max(0,Number(v.generalReservePct))/100;var recommended=componentMonthly+general;var balance=Math.max(0,Number(v.currentReserve));var monthsCovered=recommended>0?balance/recommended:0;var reserveAsPctRent=rent>0?recommended/rent*100:0;var roofRemaining=Math.max(0,Number(v.roofLife)-Number(v.roofAge));var hvacRemaining=Math.max(0,Number(v.hvacLife)-Number(v.hvacAge));var whRemaining=Math.max(0,Number(v.waterHeaterLife)-Number(v.waterHeaterAge));var refreshRemaining=Math.max(0,Number(v.refreshLife)-Number(v.refreshAge));var items=[{name:'Roof',years:roofRemaining},{name:'HVAC',years:hvacRemaining},{name:'Water heater',years:whRemaining},{name:'Interior refresh',years:refreshRemaining}];items.sort(function(a,b){return a.years-b.years;});var nextItem=items[0].name;var nextYears=items[0].years;var yearlyReserve=recommended*12;return {recommendedMonthly:recommended,componentMonthly:componentMonthly,reserveAsPctRent:reserveAsPctRent,monthsCovered:monthsCovered,roofAnnual:roof,hvacAnnual:hvac,waterHeaterAnnual:wh,refreshAnnual:refresh,generalReserveMonthly:general,yearlyReserve:yearlyReserve,nextItem:nextItem,nextYears:nextYears};",
+        "results": [
+          {
+            "key": "recommendedMonthly",
+            "label": "Recommended monthly reserve",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Component funding plus general reserve"
+          },
+          {
+            "key": "componentMonthly",
+            "label": "Component funding",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Roof, HVAC, water heater and refresh"
+          },
+          {
+            "key": "reserveAsPctRent",
+            "label": "Share of rent",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Monthly reserve target as a share of rent"
+          },
+          {
+            "key": "monthsCovered",
+            "label": "Months covered",
+            "format": "number",
+            "digits": 1,
+            "sub": "Current balance divided by monthly target"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "roofAnnual",
+            "label": "Roof reserve / year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "hvacAnnual",
+            "label": "HVAC reserve / year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "waterHeaterAnnual",
+            "label": "Water heater reserve / year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "refreshAnnual",
+            "label": "Interior refresh / year",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "generalReserveMonthly",
+            "label": "General reserve / month",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "yearlyReserve",
+            "label": "Total reserve / year",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.monthsCovered < 6",
+            "level": "warn",
+            "text": "The current reserve covers less than six months of the recommended funding. Build the balance before the next major component reaches the end of its life."
+          },
+          {
+            "when": "m.reserveAsPctRent > 15",
+            "level": "warn",
+            "text": "The reserve target is above 15% of rent. Check replacement costs and lives, or plan for a rent increase; the property may need a large capital event soon."
+          },
+          {
+            "when": "m.nextYears <= 3",
+            "level": "info",
+            "text": "One listed component is within three years of the end of its expected life. Get a current quote and confirm the reserve balance can absorb it."
+          },
+          {
+            "when": "v.generalReservePct < 5",
+            "level": "info",
+            "text": "A general reserve below 5% of rent may be thin for small repairs, turnover paint and minor plumbing."
+          }
+        ],
+        "copy": {
+          "title": "DOORYIELD — MAINTENANCE RESERVE PLAN",
+          "lines": [
+            "Rent: {monthlyRent}/month · current reserve: {currentReserve}",
+            "Component funding: roof {roofAnnual}, HVAC {hvacAnnual}, water heater {waterHeaterAnnual}, refresh {refreshAnnual}",
+            "General reserve ({generalReservePct}% of rent): {generalReserveMonthly}/month",
+            "Recommended monthly reserve: {recommendedMonthly} ({yearlyReserve}/year)",
+            "Reserve as share of rent: {reserveAsPctRent}%",
+            "Current balance covers {monthsCovered} months of funding",
+            "Next component horizon: {nextItem} in about {nextYears} years"
+          ],
+          "footer": "Planning estimate in today's dollars. Update quotes, service lives and reserve balance every year."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "rental cash flow calculator for landlords",
+    "cap rate calculator for rental property",
+    "cash on cash return calculator rental",
+    "rental property noi calculator",
+    "vacancy cost calculator landlord",
+    "rental maintenance reserve calculator",
+    "landlord expense spreadsheet template",
+    "rental income expense tracker excel",
+    "small landlord cash flow spreadsheet",
+    "rental turnover cost estimator",
+    "property management fee calculator rental",
+    "rental property dscr calculator",
+    "landlord tax and insurance monthly breakdown",
+    "duplex rental cash flow calculator",
+    "rental property capex reserve planner"
+  ],
+  "guides": [
+    "rental-cash-flow-noi-walkthrough",
+    "cap-rate-cash-on-cash-rental-deal"
+  ]
+}

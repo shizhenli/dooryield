@@ -1,0 +1,36 @@
+{
+  "slug": "dooryield",
+  "siteId": "G03-dooryield",
+  "brandName": "DoorYield",
+  "tagline": "Small-Portfolio Rental Cash Flow & Expense Ledger",
+  "niche": "independent landlords managing 1 to 5 rental properties",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/dooryield",
+  "ga4MeasurementId": "",
+  "productName": "Rental Income & Expense Spreadsheet Kit",
+  "productShortName": "Rental Ledger Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_1V5xKcCmlLEXzwrhcf7CKg",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "swiss-clean",
+  "heroImage": "/images/dooryield-hero.jpg",
+  "guideSlugs": [
+    "rental-cash-flow-noi-walkthrough",
+    "cap-rate-cash-on-cash-rental-deal"
+  ],
+  "tools": [
+    "/tools/rental-cashflow-calculator/",
+    "/tools/cap-rate-calculator/",
+    "/tools/vacancy-impact-calculator/",
+    "/tools/maintenance-reserve-planner/"
+  ],
+  "theme": {
+    "bg": "#F6F8FA",
+    "surface": "#FFFFFF",
+    "ink": "#111827",
+    "accent": "#0F766E",
+    "accent_soft": "#CCFBF1",
+    "secondary": "#1E3A5F"
+  }
+}
