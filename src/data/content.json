@@ -6,7 +6,7 @@
   "tagline": "Small-Portfolio Rental Cash Flow & Expense Ledger",
   "siteUrl": "https://dooryield.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 19,
   "checkoutUrl": "https://www.creem.io/payment/prod_1V5xKcCmlLEXzwrhcf7CKg",
   "supportEmail": "lshizhen56@gmail.com",
@@ -2087,5 +2087,7 @@
   "guides": [
     "rental-cash-flow-noi-walkthrough",
     "cap-rate-cash-on-cash-rental-deal"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
