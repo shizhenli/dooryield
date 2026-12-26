@@ -1,6 +1,6 @@
 ---
-title: "Cashflow Calculator For Single Family Rental Real"
-seoTitle: "Cashflow Calculator For Single Family Rental Real"
+title: "Cash Flow Calculator for Single-Family Rental Properties"
+seoTitle: "Single-Family Rental Cash Flow Calculator | DoorYield"
 description: "Single-family rentals look deceptively simple on a listing sheet: subtract the mortgage from the rent and pocket the difference. A disciplined cashflow..."
 keyword: "cashflow calculator for single family rental"
 publishDate: 2026-12-26
@@ -22,7 +22,7 @@ Single-family rentals look deceptively simple on a listing sheet: subtract the m
 
 <figure class="guide-figure">
   <img src="/images/guides/cashflow-calculator-for-single-family-rental-real-chart.svg" alt="Cashflow Calculator For Single Family Rental Real: cashflow calculator for single family rental benchmark infographic" loading="lazy" width="1200" height="640" />
-  <figcaption>Cashflow Calculator For Single Family Rental Real</figcaption>
+  <figcaption>Cash Flow Calculator for Single-Family Rental Properties</figcaption>
 </figure>
 
 
